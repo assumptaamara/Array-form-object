@@ -1,0 +1,53 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.form{
+       background-color: #001f3f;
+    padding: 30px;
+    margin-left: 550px;
+    margin-right: 550px;
+    margin-top: 100px;
+    border-radius: 40px;
+}
+
+.form h2{
+    font-size: 35px;
+    padding: 30px;
+    font: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ text-align: center;
+    color: #fff;
+}
+
+.form p{
+
+padding-left: 35px;
+border-radius: 2px 8px;
+display: flex;
+justify-content: center;
+padding: 20px;
+}
+
+.form p input{
+    padding: 8.5px;
+    padding-left: 100px;
+        padding-right: 80px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 8px;
+    border: 4px solid red;
+}
+
+.form button{
+    padding: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: red;
+    color: #fff;
+     border: 1px solid;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
